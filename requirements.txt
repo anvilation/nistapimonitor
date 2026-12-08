@@ -1,0 +1,6 @@
+requests>=2.31
+PyYAML>=6.0
+python-dotenv>=1.0
+# Azure Functions hosting (not needed to run locally from the command line)
+azure-functions>=1.20
+azure-storage-blob>=12.19

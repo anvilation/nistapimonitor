@@ -1,0 +1,10 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "STATE_BLOB_CONTAINER": "nvd-monitor",
+    "NVD_API_KEY": "",
+    "TEAMS_WEBHOOK_URL": ""
+  }
+}

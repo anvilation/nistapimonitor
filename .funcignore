@@ -1,0 +1,12 @@
+.venv/
+.git/
+.vscode/
+tests/
+__pycache__/
+.pytest_cache/
+.env
+.env.example
+state.json
+local.settings.json
+local.settings.example.json
+requirements-dev.txt
