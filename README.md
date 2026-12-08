@@ -60,7 +60,7 @@ Each run checks the period since the previous run, minus a 15-minute overlap. On
 To run it hourly with Windows Task Scheduler:
 
 ```powershell
-schtasks /Create /SC HOURLY /TN "NVD CVE Monitor" /TR "cmd /c cd /d C:\driverlane\projects\nistapimonitor && .venv\Scripts\python -m nvd_monitor >> monitor.log 2>&1"
+schtasks /Create /SC HOURLY /TN "NVD CVE Monitor" /TR "cmd /c cd /d C:\nistapimonitor && .venv\Scripts\python -m nvd_monitor >> monitor.log 2>&1"
 ```
 
 ## Deploy as an Azure Function
